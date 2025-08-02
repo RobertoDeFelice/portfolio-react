@@ -6,13 +6,19 @@ function Projects() {
             titolo: 'Portfolio Personale',
             descrizione: 'Un sito portfolio sviluppato con React per presentare le mie competenze.',
             link: 'https://github.com/RobertoDeFelice/portfolio-react',
-            demo: 'https://portfolio-demo.vercel.app/'
+            demo: 'portfolio-react-g3ot.vercel.app'
+        },
+        {
+            titolo: 'Diario di bordo',
+            descrizione: 'Applicazione per segnare le attività e i progressi.',
+            link: 'https://github.com/RobertoDeFelice/portfolio-react',
+            demo: 'diario-di-bordo.vercel.app'
         },
         {
             titolo: 'App ToDo',
             descrizione: 'Applicazione per la gestione delle attività con salvataggio locale.',
-            link: 'https://github.com/RobertoDeFelice/todo-app',
-            demo: 'https://todo-demo.vercel.app/'
+            link: 'https://github.com/RobertoDeFelice/Diario-di-bordo',
+            demo: 'diario-di-bordo.vercel.app'
         }
     ];
 
